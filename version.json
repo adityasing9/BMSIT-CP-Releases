@@ -3,7 +3,7 @@
   "versionName": "1.2.53",
   "releaseTitle": "BMSIT CP v1.2.53",
   "releaseNotes": "• Fixed Check for Updates failing with HTTP 403 when the GitHub API rate limit is reached (falls back cleanly to verified version.json / releases metadata)",
-  "downloadUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/download/latest/BMSIT-CP.apk",
+  "downloadUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/download/latest/BMSIT-CP-v1.2.53.apk",
   "htmlUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/latest",
   "web3formsAccessKey": "605e48ce-89a3-44c9-b19c-c2fe53896441",
   "announcement": {
