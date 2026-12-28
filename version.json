@@ -1,0 +1,19 @@
+{
+  "versionCode": 55,
+  "versionName": "1.2.52",
+  "releaseTitle": "BMSIT CP v1.2.52",
+  "releaseNotes": "• Switched public APK downloads, OTA update checks, and remote notices to the dedicated public releases repo (BMSIT-CP-Releases) while keeping source code private",
+  "downloadUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/download/latest/BMSIT-CP.apk",
+  "htmlUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/latest",
+  "web3formsAccessKey": "605e48ce-89a3-44c9-b19c-c2fe53896441",
+  "announcement": {
+    "id": "v1.2.50-contineo-student-photo",
+    "enabled": false,
+    "title": "Contineo Profile Photo Sync",
+    "message": "Log in once on v1.2.52 to automatically pull your student photo onto the Home header, Account Switcher & notifications (stored locally on your device only).",
+    "actionUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/latest",
+    "actionLabel": "Get v1.2.52",
+    "minVersionCode": 23,
+    "maxVersionCode": 999999
+  }
+}
