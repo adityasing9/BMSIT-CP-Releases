@@ -1,18 +1,18 @@
 {
-  "versionCode": 56,
-  "versionName": "1.2.53",
-  "releaseTitle": "BMSIT CP v1.2.53",
-  "releaseNotes": "• Fixed Check for Updates failing with HTTP 403 when the GitHub API rate limit is reached (falls back cleanly to verified version.json / releases metadata)",
-  "downloadUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/download/latest/BMSIT-CP-v1.2.53.apk",
+  "versionCode": 57,
+  "versionName": "1.2.54",
+  "releaseTitle": "BMSIT CP v1.2.54",
+  "releaseNotes": "• Updated WhatsApp Share Card & QR code to Design B2 Aquamorphic Aurora with the BMSITM 25 logo and live bmsit-cp-web.vercel.app/download URL\n• Refreshed share message to showcase attendance widgets, Class Schedule, offline IA Marks Converter, photo notifications & 60–144 Hz UI",
+  "downloadUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/download/latest/BMSIT-CP-v1.2.54.apk",
   "htmlUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/latest",
   "web3formsAccessKey": "605e48ce-89a3-44c9-b19c-c2fe53896441",
   "announcement": {
     "id": "v1.2.50-contineo-student-photo",
     "enabled": false,
     "title": "Contineo Profile Photo Sync",
-    "message": "Log in once on v1.2.53 to automatically pull your student photo onto the Home header, Account Switcher & notifications (stored locally on your device only).",
+    "message": "Log in once on v1.2.54 to automatically pull your student photo onto the Home header, Account Switcher & notifications (stored locally on your device only).",
     "actionUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/latest",
-    "actionLabel": "Get v1.2.53",
+    "actionLabel": "Get v1.2.54",
     "minVersionCode": 23,
     "maxVersionCode": 999999
   }
