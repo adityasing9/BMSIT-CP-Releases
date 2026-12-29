@@ -1,18 +1,18 @@
 {
-  "versionCode": 57,
-  "versionName": "1.2.54",
-  "releaseTitle": "BMSIT CP v1.2.54",
-  "releaseNotes": "• Updated WhatsApp Share Card & QR code to Design B2 Aquamorphic Aurora with the BMSITM 25 logo and live bmsit-cp-web.vercel.app/download URL\n• Refreshed share message to showcase attendance widgets, Class Schedule, offline IA Marks Converter, photo notifications & 60–144 Hz UI",
-  "downloadUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/download/latest/BMSIT-CP-v1.2.54.apk",
+  "versionCode": 58,
+  "versionName": "1.2.55",
+  "releaseTitle": "BMSIT CP v1.2.55",
+  "releaseNotes": "• Added Auto Random Theme in Settings → Appearance: smoothly morphs between random color accents (10s / 30s / 1m / 5m / 15m / 30m) while the app is open, never repeating or switching serially\n• Added Shuffle Now button and automatic pause when the app moves to background",
+  "downloadUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/download/latest/BMSIT-CP-v1.2.55.apk",
   "htmlUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/latest",
   "web3formsAccessKey": "605e48ce-89a3-44c9-b19c-c2fe53896441",
   "announcement": {
-    "id": "v1.2.50-contineo-student-photo",
-    "enabled": false,
-    "title": "Contineo Profile Photo Sync",
-    "message": "Log in once on v1.2.54 to automatically pull your student photo onto the Home header, Account Switcher & notifications (stored locally on your device only).",
+    "id": "v1.2.55-auto-random-theme",
+    "enabled": true,
+    "title": "New: Auto Random Theme",
+    "message": "Turn on Auto Random Theme in Settings → Appearance to smoothly switch to random accent colors every 10s–30m while the app is open.",
     "actionUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/latest",
-    "actionLabel": "Get v1.2.54",
+    "actionLabel": "Get v1.2.55",
     "minVersionCode": 23,
     "maxVersionCode": 999999
   }
