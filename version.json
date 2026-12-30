@@ -1,18 +1,18 @@
 {
-  "versionCode": 59,
-  "versionName": "1.2.56",
-  "releaseTitle": "BMSIT CP v1.2.56",
-  "releaseNotes": "• Added SEE Predictor & Credit-Weighted SGPA/CGPA Calculator (CIE /50 + SEE /100÷2 = 100)\n• Shows exact minimum SEE marks required per grade (O–P, enforcing 35/100 pass rule & flagging >100 targets), optional what-if SEE input, credits per subject, Import from IA Marks, and cumulative CGPA with previous semesters\n• Added Slide 2 on the Home Screen banner carousel plus a direct shortcut from IA Marks Converter",
-  "downloadUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/download/latest/BMSIT-CP-v1.2.56.apk",
+  "versionCode": 60,
+  "versionName": "1.2.57",
+  "releaseTitle": "BMSIT CP v1.2.57",
+  "releaseNotes": "• Added automatic Contineo sync for Final CIE (/50) marks from the Home CIE chart and Subject CIE pages into SEE Predictor & CGPA (plus IA1–IA3 marks into IA Marks Converter)\n• Added automatic Cumulative CGPA & Earned Credits sync when opening Exam History once in Login\n• Preserves manually edited credits, target grades, and SEE scores; skips pending audit courses like BNSK509\n• Updated SEE Predictor tip banner explaining how to sync all subjects' CIE marks and Exam History",
+  "downloadUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/download/latest/BMSIT-CP-v1.2.57.apk",
   "htmlUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/latest",
   "web3formsAccessKey": "605e48ce-89a3-44c9-b19c-c2fe53896441",
   "announcement": {
-    "id": "v1.2.56-see-predictor-cgpa",
+    "id": "v1.2.57-contineo-cie-cgpa-sync",
     "enabled": true,
-    "title": "New: SEE Predictor & CGPA",
-    "message": "Enter CIE (/50) and subject credits to see the exact minimum SEE (/100) marks required for each grade, test what-if scores, and calculate live SGPA & CGPA.",
+    "title": "New: Auto-Sync CIE & CGPA",
+    "message": "Check each subject's CIE marks once in Login to sync into SEE Predictor, and tap Exam History once to auto-fill your CGPA & credits.",
     "actionUrl": "https://github.com/adityasing9/BMSIT-CP-Releases/releases/latest",
-    "actionLabel": "Get v1.2.56",
+    "actionLabel": "Get v1.2.57",
     "minVersionCode": 23,
     "maxVersionCode": 999999
   }
